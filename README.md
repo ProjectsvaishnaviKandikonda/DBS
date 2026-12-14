@@ -10,7 +10,7 @@
 An end-to-end applied AI and anomaly detection pipeline designed for **Risk-Based Authentication (RBA)** and **Zero Trust Session Security**. The system ingests multi-dimensional authentication telemetry, executes real-time feature engineering across temporal, spatial, and device dimensions, and scores session risk using gradient-boosted decision trees (**XGBoost** and **LightGBM**) achieving **~82% recall** on threat detection.
 
 Includes a complete REST API with Flask, interactive security dashboard, audit logging, and batch prediction capabilities.
-
+Streamlit App URL : https://applied-ai-anomaly-detection-systems.streamlit.app
 ---
 
 ## 📌 Executive Summary & Key Results
